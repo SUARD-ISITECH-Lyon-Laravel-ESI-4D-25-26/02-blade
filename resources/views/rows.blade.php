@@ -20,11 +20,11 @@
                         </thead>
                         <tbody>
                             @foreach ($users as $user)
-                                {{-- Task: only every second row should have "bg-red-100" --}}
+                                {{-- TÂCHE : seules les lignes paires (2e, 4e, etc.) doivent avoir la classe CSS "bg-red-100" --}}
                                 <tr class="bg-red-100">
-                                    <td>{{-- Task: add row number here: 1, 2, etc. --}}</td>
+                                    <td>{{-- TÂCHE : ajoutez ici le numéro de ligne : 1, 2, etc. --}}</td>
                                     <td>{{ $user->name }}</td>
-                                    {{-- Task: only the FIRST row should have email with "font-bold" --}}
+                                    {{-- TÂCHE : seule la PREMIÈRE ligne doit avoir l'email avec la classe "font-bold" --}}
                                     <td class="font-bold">{{ $user->email }}</td>
                                     <td>{{ $user->created_at }}</td>
                                 </tr>

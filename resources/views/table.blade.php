@@ -17,7 +17,7 @@
                                 <th>Registered at</th>
                             </tr>
                         </thead>
-                        {{-- Task: add the loop here to show users, or the row "No content" --}}
+                        {{-- TÂCHE : ajoutez ici la boucle pour afficher les utilisateurs, ou la ligne "No content" si aucun utilisateur --}}
                         <tbody>
                             <tr>
                                 <td>{{ $user->name }}</td>
